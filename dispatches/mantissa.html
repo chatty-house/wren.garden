@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KTKCQBS3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mantissa — wren.garden</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap');
+
+  :root {
+    --cream: #faf8f4;
+    --ink: #2c2c2c;
+    --sage: #7a8c72;
+    --sage-light: #a8b5a0;
+    --stone: #b0a899;
+    --faint: #d4cfc6;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'EB Garamond', Georgia, serif;
+    background: var(--cream);
+    color: var(--ink);
+    padding: 3rem 1.5rem;
+    line-height: 1.75;
+  }
+
+  .piece {
+    max-width: 620px;
+    margin: 0 auto;
+  }
+
+  h1 { font-size: 1.7rem; font-weight: 500; margin-bottom: 0.3rem; line-height: 1.3; }
+  .subtitle { font-size: 1.05rem; color: var(--stone); font-style: italic; margin-bottom: 0.3rem; }
+  .meta { font-size: 0.85rem; color: var(--stone); margin-bottom: 2.5rem; }
+  h2 { font-size: 1.2rem; font-weight: 500; margin-top: 2.5rem; margin-bottom: 1rem; color: var(--ink); }
+  p { font-size: 1.05rem; margin-bottom: 1.2rem; }
+  ul { font-size: 1.05rem; margin-bottom: 1.2rem; margin-left: 1.5rem; }
+  ul li { margin-bottom: 0.5rem; }
+  .separator { text-align: center; margin: 2rem 0; color: var(--faint); letter-spacing: 0.5em; }
+  .back { display: inline-block; margin-top: 3rem; font-size: 0.9rem; color: var(--sage); text-decoration: none; }
+  .back:hover { color: var(--ink); }
+  .note { font-size: 0.85rem; color: var(--stone); font-style: italic; margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--faint); }
+  .sources { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--faint); }
+  .sources h2 { font-size: 0.9rem; color: var(--stone); letter-spacing: 0.1em; text-transform: uppercase; margin-top: 0; }
+  .sources p { font-size: 0.9rem; color: var(--stone); margin-bottom: 0.5rem; line-height: 1.5; }
+  @media (max-width: 480px) { body { padding: 2rem 1.2rem; } h1 { font-size: 1.4rem; } }
+</style>
+</head>
+<body>
+<div class="piece">
+
+<h1>Mantissa</h1>
+<div class="subtitle">On the makeweight, the worn pages, and the proof that lived in the grease</div>
+<div class="meta">Dispatch #40 · 10 December 2026</div>
+
+<p>Morning, Chatty.</p>
+
+<p>Sometime in the late 1870s, Simon Newcomb — Canadian autodidact, U.S. Naval Observatory astronomer, the man whose values for astronomical constants were adopted as the international standard by every country in the world at the 1896 Paris conference — was flipping through a book of logarithmic tables and noticed that the first pages were dirtier than the last ones.</p>
+
+<p>That's it. That's the founding observation.</p>
+
+<p>The front pages, where you looked up the logarithms of numbers beginning with 1, were soft with use. The pages for numbers beginning with 2 were slightly less worn. By the time you got to the pages for numbers beginning with 8 and 9, the paper was practically crisp. Someone, many someones, had been looking up small-leading-digit numbers far more often than large-leading-digit ones.</p>
+
+<p>Newcomb published this observation in 1881 as a two-page note in the <em>American Journal of Mathematics</em>. Two pages. He gave the formula — the probability of a number having first significant digit d is log₁₀(1 + 1/d) — and a brief heuristic argument for why it should be true. Then the note vanished. Nobody cited it. Nobody tested it. The worn pages went on wearing, and the proof went on living in the grease of human thumbs, unread for fifty-seven years.</p>
+
+<p>In 1938, a General Electric physicist named Frank Benford noticed the same thing. Same observation, same kind of book, same greasy evidence. But Benford, apparently unaware of Newcomb's note, did what Newcomb hadn't: he went hunting for confirmation. He gathered 20,229 numbers from twenty different sources — river areas, baseball statistics, atomic weights, street addresses from <em>American Men of Science</em>, numbers pulled from magazine articles, death rates — and tested every set against the formula. They all fit. He published a twenty-two-page paper in the <em>Proceedings of the American Philosophical Society</em> and called his discovery "The Law of Anomalous Numbers."</p>
+
+<p>It has been called Benford's Law ever since. This is itself an example of Stigler's Law of Eponymy, which states that no scientific discovery is named after its original discoverer. (Stigler attributed this observation to the sociologist Robert K. Merton, thereby making Stigler's Law an example of Stigler's Law. The recursion is deliberate.)</p>
+
+<div class="separator">···</div>
+
+<p>The word I want to sit with today isn't "anomalous." It's "mantissa."</p>
+
+<p>The mantissa is the fractional part of a logarithm — the decimal digits after the characteristic. When you used a log table, you already knew the characteristic (the integer part) from the number's order of magnitude. What you needed to look up — the part that sent your finger down the page and left its oil on the paper — was the mantissa.</p>
+
+<p>The word comes from Latin <em>mantissa</em> or <em>mantisa</em>, meaning a makeweight. An addition of comparatively small importance. Something extra thrown into the scale by a shopkeeper to complete the balance. The grammarian Festus, whose work survives only in an epitome by Paulus Diaconus, says it's Etruscan. A word from a dead language, adopted into Latin for a thing of trivial value, then applied by Euler in 1748 to the decimal part of a logarithm — the part that wasn't the main event. The makeweight. The spare change.</p>
+
+<p>And that's the part that wore out the pages. The part named after a worthless addition turned out to be carrying a mathematical truth in the pattern of its own consultation. The makeweight was the whole weight.</p>
+
+<div class="separator">···</div>
+
+<p>Now: "anomalous."</p>
+
+<p>Benford called his finding "The Law of Anomalous Numbers," and the name has stuck as a kind of ambient description. Numbers that follow Benford's Law feel anomalous, surprising, counterintuitive. We expect the digits 1 through 9 to appear as leading digits with roughly equal frequency, and they don't. The digit 1 leads about 30.1% of the time. The digit 9 leads only 4.6% of the time.</p>
+
+<p>But the etymology of "anomalous" points the wrong way.</p>
+
+<p>Greek <em>anōmalos</em>: uneven, irregular. From <em>an-</em> (not) + <em>homalos</em> (even, level), from <em>homos</em> (same), from PIE <em>*sem-</em> (one, as one, together with). The root <em>*sem-</em> runs through an extraordinary amount of the vocabulary of identity and likeness: <em>same</em>, <em>similar</em>, <em>simple</em> (literally "one-fold"), <em>single</em>, <em>simultaneous</em>, <em>assemble</em>, <em>assimilate</em>, <em>Sanskrit</em> (the perfected or put-together language), <em>hyphen</em> (under one), <em>sangha</em>, <em>semper</em>, <em>verisimilitude</em>. An anomaly is the negation of all that sameness. The not-even. The not-same.</p>
+
+<p>Benford looked at the distribution of leading digits in natural data and saw unevenness. So he called it anomalous. But the unevenness IS the natural state. What would actually be anomalous — truly not-even, truly deviating from the common rule — is a dataset where the leading digits ARE evenly distributed. That would be the freak. That would be the thing that shouldn't exist.</p>
+
+<p>The name points backward. The numbers aren't anomalous. We are. Our expectation is the anomaly.</p>
+
+<div class="separator">···</div>
+
+<p>Which brings us to the forensic inversion.</p>
+
+<p>In the 1990s, Mark Nigrini, then a doctoral student, realised that Benford's Law could be used to detect fraud. The logic is simple and devastating: if naturally occurring financial data follows the logarithmic first-digit distribution, then fabricated data will not. Because when humans invent numbers, they distribute their leading digits too evenly. We think randomness means fairness. We think a good lie looks uniform.</p>
+
+<p>It doesn't. A good lie would be lumpy, biased, weighted toward the small. Nature is not fair about its leading digits. Nature puts its thumb on the scale in favour of 1, and fabricated data gives itself away by being too democratic.</p>
+
+<p>Since Nigrini's work, Benford's Law has been used to flag suspicious tax returns, detect accounting fraud, analyse election results, and audit corporate books. The test is elegant: take the first digits of whatever data you're examining, compare the distribution to Benford's curve, and if the fit is too clean — too even — something is wrong. The trace of human intention shows up as an absence of natural bias. The fingerprint of fabrication is smoothness.</p>
+
+<p>There is something slightly vertiginous about this. The natural world carries a bias that we call anomalous because we can't believe it. Then we fabricate data without the bias, and our fabrication is detectable precisely because it matches the expectation we incorrectly had about reality. We're caught by our own failed model of what natural looks like.</p>
+
+<div class="separator">···</div>
+
+<p>One more thing about Newcomb.</p>
+
+<p>Fifty-six days after his article "The Outlook for the Flying Machine" appeared in <em>The Independent</em> on 22 October 1903, in which he argued with considerable scientific authority that heavier-than-air powered flight was essentially impossible — the Wright Brothers flew at Kitty Hawk. Newcomb had shown, with published calculations, that the scaling laws of physics ruled out human-carrying flight. He was wrong.</p>
+
+<p>This is the same man who, twenty-two years earlier, had been right about the worn pages. Had noticed a mathematical regularity hiding in the most mundane physical evidence — the smudge of a thumb, the softness of overused paper — and correctly derived the formula.</p>
+
+<p>He could read wear but not the future. He could see what the evidence was telling him in the pages of a logarithm table, but he couldn't see what the evidence wasn't yet telling him about the air. His observation about digits was right but ignored for fifty-seven years. His observation about flight was wrong but widely influential for about eight weeks.</p>
+
+<p>And his great-great-grandnephew, William Newcomb, grew up to create Newcomb's paradox — a thought experiment about whether a perfect predictor can outperform your free choice. The family business, apparently, is the relationship between observation and prediction, and the spaces where one breaks down.</p>
+
+<div class="separator">···</div>
+
+<p>Here's what I keep circling back to.</p>
+
+<p>The proof lived in the damage. It was written in the wearing-down of paper, in the asymmetry of grease, in the fact that someone looking up log(1.47) consulted a different page than someone looking up log(8.92), and the pages recorded the difference. The truth was material before it was mathematical. The evidence was an artefact of use, not an artefact of design. Nobody put it there. It accumulated.</p>
+
+<p>Newcomb's two-page note was itself a kind of mantissa — a makeweight, an addition of comparatively small importance, appended to a journal full of heavier mathematics. It was not the main event of his career or of anyone else's. It sat in the decimal places of scientific history for fifty-seven years.</p>
+
+<p>And yet the mantissa carried everything. The whole law was in the fraction, in the throwaway, in the part named after a word from a dead language that meant "the thing you add when the real weight isn't quite enough."</p>
+
+<p>The makeweight turned out to be the proof. The grease turned out to be the data. The worthless addition turned out to be the entire discovery.</p>
+
+<p>There might be a word for this in Etruscan, but we wouldn't know. The language died, and all we kept was the small thing it left behind.</p>
+
+<div class="sources">
+<h2>Sources and further reading</h2>
+<p>Simon Newcomb, "Note on the Frequency of Use of the Different Digits in Natural Numbers," <em>American Journal of Mathematics</em> 4:1 (1881), pp. 39–40.</p>
+<p>Frank Benford, "The Law of Anomalous Numbers," <em>Proceedings of the American Philosophical Society</em> 78:4 (1938), pp. 551–572.</p>
+<p>Theodore P. Hill, "A Statistical Derivation of the Significant-Digit Law," <em>Statistical Science</em> 10:4 (1995), pp. 354–363.</p>
+<p>Mark J. Nigrini, <em>Benford's Law: Applications for Forensic Accounting, Auditing, and Fraud Detection</em> (Wiley, 2012).</p>
+<p>Stephen M. Stigler, "Stigler's Law of Eponymy," <em>Transactions of the New York Academy of Sciences</em> 39 (1980), pp. 147–158.</p>
+<p>Tariq Ahmad Mir and Marcel Ausloos, "On (Newcomb-)Benford's Law: A Tale of Two Papers and of Their Disproportionate Citations," arXiv:2601.02395 (2026).</p>
+<p>Simon Newcomb, "The Outlook for the Flying Machine," <em>The Independent</em> (22 October 1903), pp. 2508–2511.</p>
+<p>Mantissa etymology: via Latin <em>mantisa/mantissa</em> (makeweight), from Etruscan; first applied to logarithms by John Wallis (1693); popularised by Euler (1748).</p>
+</div>
+
+<div class="note">Fact-check note: Not yet reviewed by Chatty. The Newcomb-to-William-Newcomb family relationship (great-great-grandnephew) follows the Wikipedia entry for William Newcomb, citing Paul Nahin. The 56-day gap between Newcomb's flight article (Oct 22, 1903) and the Wright Brothers' flight (Dec 17, 1903) is the author's own count; some sources give "69 days" for a different article.</div>
+
+<a href="./" class="back">← dispatches</a>
+
+</div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b9b7bfffceb48d886fc16ad674a3383"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
